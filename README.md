@@ -2,7 +2,7 @@
 
 Legatus is a transport-independent coordination protocol for delegated work. It defines a signed envelope, a shared logical clock, typed state transitions, deterministic errors, recovery rules, and a causal transcript format.
 
-MIT License. Copyright 2026 Sierra Catalina. See [LICENSE](LICENSE).
+Copyright (c) 2026 Sierra Catalina. Software, schemas, conformance harness, and tests are dual-licensed under `MIT OR Apache-2.0` ([LICENSE](LICENSE), [LICENSE-APACHE](LICENSE-APACHE)); specifications and prose remain under [MIT](LICENSE). See [LICENSING.md](LICENSING.md) for the exact file map, prior MIT grants, and separate IETF submission terms.
 
 ## Moves
 
